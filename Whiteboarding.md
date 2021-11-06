@@ -1,6 +1,5 @@
-# Planning for the project
+# Capabilities
 
-## Capabilities
 - Water alarm for engine room
 - Engine block temperature
 - Engine RPM
