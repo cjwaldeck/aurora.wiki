@@ -5,11 +5,11 @@ Data will be pushed to a server at a remote location. It will be pushed over GPR
 
 ## Capabilities
 
+- GPS position
 - Water alarm for engine room
 - Engine block temperature
 - Engine RPM
 - Turn on/off navigational instruments
 - Translate data from nexus nx2 instruments (FDX) to NMEA2000
-- GPS
 - Store sensor + FDX data for the past X min
 - Push data to server via GPRS every X min
