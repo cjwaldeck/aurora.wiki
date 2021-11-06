@@ -2,6 +2,8 @@ Some kind of microcontroller (STM32?) should collect and publish data from a set
 
 Data will be pushed to a server at a remote location. It will be pushed over GPRS as it is fast enough for this small amount of data and has the best coverage. Results will be published on a web server accessible from a phone or tablet.
 
+If possible the system should also translate the FDX feed from the Nexus NX2 instruments (wind and speed) to supply the autopilot with this in the NMEA2000 format. If this is possible then this data can be collected to. For this we need to find a way to snoop this data.
+
 
 ## Capabilities
 
