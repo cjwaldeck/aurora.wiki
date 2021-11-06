@@ -1,4 +1,4 @@
-# Capabilities
+## Capabilities
 
 - Water alarm for engine room
 - Engine block temperature
