@@ -1,3 +1,8 @@
+Some kind of microcontroller (STM32?) should collect and publish data from a set of sensors. While the boat is in use it will be done continuously. When the boat is docked it will be done at an interval of 20? min (TBD). The system will then power up, collect, publish and then shut down.
+
+Data will be pushed to a server at a remote location. It will be pushed over GPRS as it is fast enough for this small amount of data and has the best coverage. Results will be published on a web server accessible from a phone or tablet.
+
+
 ## Capabilities
 
 - Water alarm for engine room
