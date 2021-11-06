@@ -12,6 +12,6 @@ If possible the system should also translate the FDX feed from the Nexus NX2 ins
 - Engine block temperature
 - Engine RPM
 - Turn on/off navigational instruments
-- Translate data from nexus nx2 instruments (FDX) to NMEA2000
+- Translate data from nexus nx2 instruments (FDX) to NMEA182
 - Store sensor + FDX data for the past X min
 - Push data to server via GPRS every X min
